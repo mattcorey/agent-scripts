@@ -49,4 +49,9 @@ Each poll:
 - Do not rewrite PR history unless explicitly requested and allowed.
 - Do not batch unrelated fixes into one commit just because they arrived during the same watch window.
 - Do not leave long-running shell sessions active at final response.
-- Final response should summarize handled items, commits pushed, comments posted, and whether the watch window completed or stopped on a blocker.
+
+## End-of-Review Summary
+
+- As you handle review items, record what changed, which item it addressed, how you verified it, and any commit or comment links.
+- On every exit, use these notes and the PR commits and diff between the starting and final heads to summarize all changes made during the watch. Include changes that were later revised or reverted, and credit other contributors when their changes are identifiable. If there were no changes, say so.
+- In the final response, explain what each change accomplished and why it was made. Include verification results, commits pushed, comments posted, the final review and check status, and why monitoring ended. Flag unresolved items and anything you could not verify.
